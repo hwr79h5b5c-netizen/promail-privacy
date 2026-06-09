@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - ProMail Suite</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: #1a1a1a;
+            background: #ffffff;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        
+        h1 {
+            font-size: 36px;
+            font-weight: 700;
+            color: #0a0a0a;
+            margin-bottom: 10px;
+            letter-spacing: -0.02em;
+        }
+        
+        .suite-name {
+            font-size: 18px;
+            color: #666;
+            font-weight: 500;
+        }
+        
+        .extension-badges {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+        
+        .badge {
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        
+        .badge-coldbase {
+            background: #3b82f6;
+            color: white;
+        }
+        
+        .badge-commit {
+            background: #eab308;
+            color: #0a0a0a;
+        }
+        
+        h2 {
+            font-size: 24px;
+            font-weight: 700;
+            color: #0a0a0a;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            letter-spacing: -0.01em;
+        }
+        
+        p, li {
+            font-size: 16px;
+            color: #404040;
+            margin-bottom: 16px;
+        }
+        
+        ul {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+        
+        li {
+            margin-bottom: 12px;
+        }
+        
+        .highlight-box {
+            background: #f8f9fa;
+            border-left: 4px solid #3b82f6;
+            padding: 20px 24px;
+            margin: 30px 0;
+            border-radius: 8px;
+        }
+        
+        .highlight-box h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: #0a0a0a;
+            margin-bottom: 12px;
+        }
+        
+        .highlight-box p {
+            margin-bottom: 8px;
+        }
+        
+        .check-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 12px;
+        }
+        
+        .check-icon {
+            color: #10b981;
+            font-weight: bold;
+            margin-right: 10px;
+            font-size: 18px;
+        }
+        
+        .contact-section {
+            background: #0a0a0a;
+            color: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            margin-top: 60px;
+            text-align: center;
+        }
+        
+        .contact-section h2 {
+            color: #ffffff;
+            margin-top: 0;
+        }
+        
+        .contact-section a {
+            color: #3b82f6;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .contact-section a:hover {
+            text-decoration: underline;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 2px solid #f0f0f0;
+            color: #888;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Privacy Policy</h1>
+            <div class="suite-name">ProMail Suite</div>
+            <div class="extension-badges">
+                <span class="badge badge-coldbase">Coldbase</span>
+                <span class="badge badge-commit">Commit</span>
+            </div>
+        </header>
+
+        <div class="highlight-box">
+            <h3>Our Core Promise</h3>
+            <p><strong>We collect ZERO data. Everything stays on your device. Forever.</strong></p>
+        </div>
+
+        <h2>Data Collection</h2>
+        <div class="check-item">
+            <span class="check-icon">✓</span>
+            <p><strong>No user data collected</strong> — We don't track, store, or transmit any personal information</p>
+        </div>
+        <div class="check-item">
+            <span class="check-icon">✓</span>
+            <p><strong>No analytics or telemetry</strong> — We have no idea how you use our extensions</p>
+        </div>
+        <div class="check-item">
+            <span class="check-icon">✓</span>
+            <p><strong>No external servers</strong> — All processing happens locally on your machine</p>
+        </div>
+        <div class="check-item">
+            <span class="check-icon">✓</span>
+            <p><strong>No cookies or tracking</strong> — We don't use cookies, pixels, or any tracking technology</p>
+        </div>
+        <div class="check-item">
+            <span class="check-icon">✓</span>
+            <p><strong>No third-party services</strong> — No external APIs, no data sharing, nothing</p>
+        </div>
+
+        <h2>What We Access</h2>
+        <p>Our extensions require access to Gmail to function. Here's exactly what we access and why:</p>
+        <ul>
+            <li><strong>Gmail content:</strong> We read your email content locally to detect cold emails (Coldbase) and commitments (Commit)</li>
+            <li><strong>Email metadata:</strong> Subject lines, sender addresses, timestamps — all processed locally</li>
+            <li><strong>Local storage:</strong> We save your tracked emails and commitments in your browser's local storage</li>
+        </ul>
+        <p><strong>Critical:</strong> Your email content is never sent to any external server, API, or third-party service. All processing happens on your device.</p>
+
+        <h2>How Data is Stored</h2>
+        <p>All data is stored using Chrome's <code>chrome.storage.local</code> API, which means:</p>
+        <ul>
+            <li>Data is stored only on your device</li>
+            <li>Data is not synced across devices (unless you enable Chrome sync, which is your choice)</li>
+            <li>We cannot access your data — only your browser can</li>
+            <li>Uninstalling the extension removes all stored data</li>
+        </ul>
+
+        <h2>Privacy Features</h2>
+        <ul>
+            <li><strong>Email hashing:</strong> Email addresses are hashed (SHA-256, 12-byte truncated) before storage for additional privacy</li>
+            <li><strong>No external connections:</strong> Our Content Security Policy blocks all external network requests</li>
+            <li><strong>Open source transparency:</strong> Code is available for review (contact us for access)</li>
+        </ul>
+
+        <h2>Permissions Explained</h2>
+        <p>We request the following Chrome permissions:</p>
+        <ul>
+            <li><strong>storage:</strong> To save your tracked emails locally</li>
+            <li><strong>tabs:</strong> To open dashboard pages</li>
+            <li><strong>notifications:</strong> To remind you of snoozed items (optional)</li>
+            <li><strong>alarms:</strong> For scheduled notifications</li>
+            <li><strong>https://mail.google.com/*:</strong> To integrate with Gmail</li>
+        </ul>
+        <p>We do not request any permissions beyond what's necessary for core functionality.</p>
+
+        <h2>What We Don't Do</h2>
+        <ul>
+            <li>❌ We don't send your data to servers</li>
+            <li>❌ We don't sell or share data (we don't have any to sell)</li>
+            <li>❌ We don't track your behavior</li>
+            <li>❌ We don't use your data for advertising</li>
+            <li>❌ We don't build user profiles</li>
+            <li>❌ We don't inject ads or monetize your attention</li>
+        </ul>
+
+        <h2>Freemium Model</h2>
+        <p>ProMail Suite is free forever with optional premium features. Premium features are paid add-ons, not ad-supported. We make money from premium subscriptions, not from your data.</p>
+
+        <h2>GDPR, CCPA, and Compliance</h2>
+        <p>Because we collect zero data:</p>
+        <ul>
+            <li>There's nothing to delete (right to erasure)</li>
+            <li>There's nothing to export (right to data portability)</li>
+            <li>There's nothing to correct (right to rectification)</li>
+            <li>We don't process personal data (no DPO required)</li>
+        </ul>
+        <p>We're compliant by design — privacy-first from day one.</p>
+
+        <h2>Children's Privacy</h2>
+        <p>Our extensions are not directed at children under 13. Because we collect no data, we inadvertently don't collect data from children either. If you're a parent and have concerns, contact us.</p>
+
+        <h2>Changes to This Policy</h2>
+        <p>If our privacy practices change (spoiler: they won't — we're committed to zero data collection), we'll update this page and notify users via the extension update notes.</p>
+        <p><strong>Last Updated:</strong> June 9, 2026</p>
+
+        <div class="contact-section">
+            <h2>Questions or Concerns?</h2>
+            <p>We're happy to answer any privacy questions.</p>
+            <p>Email us at: <a href="mailto:privacy@promailco.com">privacy@promailco.com</a></p>
+            <p>Instagram: <a href="https://instagram.com/promailco" target="_blank">@promailco</a></p>
+            <p>X/Twitter: <a href="https://x.com/promailco" target="_blank">@promailco</a></p>
+        </div>
+
+        <footer>
+            <p>ProMail Suite — Coldbase & Commit</p>
+            <p>Privacy-first productivity tools for Gmail</p>
+            <p>&copy; 2026 ProMail. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
